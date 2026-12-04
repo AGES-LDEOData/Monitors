@@ -24,9 +24,507 @@
         "value": 1.0
     },
     "L4": {
-        "error": 0.0,
-        "fit": "default",
-        "references": [],
-        "value": 1.756831e-08
+        "error": 4.070778301524033e-12,
+        "fit": "Average",
+        "references": [
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5710",
+                "uuid": "48723d10-ba0f-49b8-bac8-cffa74bd6cbc"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5711",
+                "uuid": "1049b18d-0d4e-4c5b-aec3-35269bdfbc9e"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5712",
+                "uuid": "b5d01b44-0c0c-468a-9997-3e926b794760"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5723",
+                "uuid": "f75c78a4-b012-49c7-b5bd-0b800f515d8a"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5724",
+                "uuid": "95384379-2a60-4798-bf1a-64f7228b4d72"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5725",
+                "uuid": "cad88787-c8db-4b32-9b32-c829afc9ec05"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5726",
+                "uuid": "91c7e710-f4b1-4e30-a8b5-ec120c8fcf9c"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5727",
+                "uuid": "343446dc-5b16-4ec1-8d0c-b42c637d30d0"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5728",
+                "uuid": "088d4096-e3bb-4f88-8476-87b6535c2286"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5729",
+                "uuid": "5d25bcda-afe0-4896-83df-9711166e617f"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5731",
+                "uuid": "d3d9f1d6-68c2-476c-8c1f-b00e5ab70b51"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5732",
+                "uuid": "0d1f4307-bee6-4b7d-9f0b-de88e87cde0d"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5733",
+                "uuid": "588d2ac4-24e6-47b4-bb6a-f4b3a8793acc"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5734",
+                "uuid": "53778eed-fedb-4169-bec1-bf27fa760c1f"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5735",
+                "uuid": "55c6d622-0fa8-45df-8db2-398d6b41c92c"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5736",
+                "uuid": "6c1973a5-e75f-4c74-96b8-d9d938f57dec"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5737",
+                "uuid": "cc797552-eb6a-4243-88cb-d26ad68fbc81"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5738",
+                "uuid": "d407132c-51e9-4587-9c9e-63ddeb081ff4"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5739",
+                "uuid": "c7dda4ae-8120-473c-b2af-4d2e20efc0fd"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5740",
+                "uuid": "d265f15c-722f-4b03-89b9-2ee30f9c3983"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5741",
+                "uuid": "dbb830e0-713e-43a3-88a9-5b8716e9d027"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5742",
+                "uuid": "cac7382b-b81c-4488-88f5-ce784bbd742d"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5743",
+                "uuid": "b9819cdc-b8ca-4fb8-8c13-17438b5d88db"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5744",
+                "uuid": "ce26dd68-5c4a-4112-835b-80d69b383c0e"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5745",
+                "uuid": "2630bb76-d46d-4238-861d-ec134b3df6c6"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5746",
+                "uuid": "da876b4b-0176-4a74-b960-ce04b66775a7"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5747",
+                "uuid": "43833d2c-1388-4344-b2ff-70a2aea05ea5"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5748",
+                "uuid": "8ce17221-e50a-4f97-97f4-38367e61d374"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5749",
+                "uuid": "dadda982-8eb5-4cc6-b046-45fad2dd8a7a"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5750",
+                "uuid": "82b53c12-ddf9-4ca2-b74e-293e15a22a1a"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5751",
+                "uuid": "7e83d0a8-ef8c-4f36-acad-35045e4dfe17"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5754",
+                "uuid": "ec311b3f-0e9d-41d8-8521-35f81290f40c"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5755",
+                "uuid": "2f4ffcf7-d8ca-4e6b-a306-a601859279d7"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5756",
+                "uuid": "495a63fb-4112-473c-9c96-ca44ff55300f"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5757",
+                "uuid": "afe90a11-1084-4d9f-a355-b9ba2918a892"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5758",
+                "uuid": "2bb10d26-8709-49d4-880d-db96a78c0076"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5759",
+                "uuid": "ac266569-0197-4d38-ad3f-99f088251fb9"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5760",
+                "uuid": "2c8da232-17a2-4766-bfde-74f3ebace5e8"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5761",
+                "uuid": "7c6a95b8-7a67-45cd-bafa-afed36fd0236"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5762",
+                "uuid": "7ffb55ef-c792-49e4-b983-f4c39174ca9f"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5763",
+                "uuid": "978ebb69-076c-4285-8bab-add020486fb6"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5764",
+                "uuid": "4a140717-6b7c-4c56-9656-b2f7da04a50f"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5765",
+                "uuid": "6296cb5d-9e86-42f4-a82e-622899a84ee7"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5766",
+                "uuid": "7efc75b1-bfd1-4a9a-b52b-79d1862f25c9"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5767",
+                "uuid": "14200f9e-2e32-452b-a16d-649df1413f9a"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5768",
+                "uuid": "4bc45efb-3169-48e6-ba4c-4749559e98b3"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5769",
+                "uuid": "8eb5ad8a-9535-48a2-b020-6b5f60706bda"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5770",
+                "uuid": "4c99804a-e864-47c5-a4f5-a52c13dd0874"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5771",
+                "uuid": "9f6414ef-f5e1-41d1-850d-ab3260c273b4"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5772",
+                "uuid": "74e28a60-ecce-4f8a-82fa-532910004087"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5773",
+                "uuid": "7c5fe580-3c41-4f3a-b59a-d3d4b93bcf55"
+            },
+            {
+                "exclude": "omit",
+                "record_id": "a-03-N-5774",
+                "uuid": "b07ab7e3-2211-41ae-90bb-852a6156c424"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5776",
+                "uuid": "43cd9672-38c9-459a-ad73-02e53e054633"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5777",
+                "uuid": "71023797-dace-4b0e-9c32-e18bf386cbfa"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5778",
+                "uuid": "3609a8a4-d8dd-42c4-beaf-3a0865f1a64a"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5779",
+                "uuid": "8f438d3b-11c4-482d-9a6e-a0fe00e8400d"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5780",
+                "uuid": "ef4dee66-4720-4fba-9f81-d38b0a4c2240"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5781",
+                "uuid": "5ecac6b9-8417-431b-b89e-3b0a54926672"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5782",
+                "uuid": "cb82800f-53a4-4607-94e0-c132254fbdb4"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5783",
+                "uuid": "efa59b55-163e-429d-92ba-835169d55121"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5786",
+                "uuid": "4a598966-1879-4125-aa28-e5e730a60010"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5787",
+                "uuid": "a653bba0-ac82-417f-9daf-c7ae8752dee6"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5788",
+                "uuid": "a9095603-c0dc-4fab-963e-f42e568f80be"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5789",
+                "uuid": "cdfb074b-32d2-4392-b078-1ba5bc9eb031"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5790",
+                "uuid": "974e656c-88cc-42c3-8111-249196f329ba"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5791",
+                "uuid": "039455ec-acbd-4f5b-abc7-0ea7340a4997"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5792",
+                "uuid": "c3b48a8c-b264-4239-8e26-3ec659b14376"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5793",
+                "uuid": "3a80a9f5-ca51-4889-ada1-c8856d73aba7"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5794",
+                "uuid": "184766e4-d0b3-43c9-a439-f93e491d7d65"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5796",
+                "uuid": "ce438540-8ef9-40aa-adc3-ebd8b0aeca27"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5797",
+                "uuid": "601b83c8-c9d2-42b1-9891-a8e77dd5bb9a"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5798",
+                "uuid": "d84ab64b-ded3-4df7-874a-2bab20b113d0"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5799",
+                "uuid": "41b3dc4b-fdd3-46c9-9614-e9421db89207"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5800",
+                "uuid": "030abf93-cd20-4d5b-879e-d60c6c2dfd6a"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5801",
+                "uuid": "ea093781-55f9-4ff9-ae39-f424d3a6af98"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5802",
+                "uuid": "98f4458b-6570-4223-b128-3d448617b7e2"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5803",
+                "uuid": "96139599-c0bf-4a96-85cc-98c8a323721a"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5804",
+                "uuid": "29402c96-c2ea-4be9-bf1a-4bc187b30cb4"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5805",
+                "uuid": "f7aabd24-1873-4493-8ee9-506e57eec7ae"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5807",
+                "uuid": "c502d4d1-4395-4c35-8827-855fea20d6f5"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5808",
+                "uuid": "ee1fb811-ad90-43b0-9f3d-c701d401fa6c"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5809",
+                "uuid": "e2c137ed-d4e0-4ff0-a9e4-ae866767970f"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5810",
+                "uuid": "59ff3553-a61d-4760-b2bf-a32762f398c2"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5811",
+                "uuid": "cd965fc8-921f-49f6-b344-ba23e6076d58"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5812",
+                "uuid": "0552de31-eb0f-417a-8903-2e5671b8d1df"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5813",
+                "uuid": "18c55f8c-310d-426e-be32-d3b9a526d06b"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5814",
+                "uuid": "f739c4da-6542-46fd-821f-cc6c1c18c7f1"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5815",
+                "uuid": "dc038daf-f4fb-4efa-be5a-49f2113a5fe0"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5816",
+                "uuid": "11c6abae-0b0a-4992-b836-7aa3a548241c"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5817",
+                "uuid": "1bd15de4-7a3a-4cb7-9fc6-d4226201af5e"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5818",
+                "uuid": "14285409-2af3-40c4-ac21-c7ed7372ccd2"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5820",
+                "uuid": "6cc7a86c-16b1-4b72-aa3d-f75206dcb06f"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5821",
+                "uuid": "8f0d7966-7812-447a-b78d-a109abc182ee"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5822",
+                "uuid": "d12fca91-c466-4ba4-b67f-640e279de85a"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5823",
+                "uuid": "ca19fe84-7281-4776-865d-2b004f4347fb"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5824",
+                "uuid": "ce191b04-f5af-4b9f-ba62-ecfd3277ae03"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5825",
+                "uuid": "3330034b-b080-488d-bc08-12e1d4a1eff7"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5826",
+                "uuid": "be37ab3d-ba92-4347-bf41-07bdf12a36a2"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-03-N-5827",
+                "uuid": "0e35b580-7ff6-4a7b-a391-e1d57a179346"
+            }
+        ],
+        "reviewed": true,
+        "standard_ratio": 298.56,
+        "value": 1.7440579700925927e-08
     }
 }
